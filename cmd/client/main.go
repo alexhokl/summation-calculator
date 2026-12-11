@@ -23,7 +23,7 @@ func main() {
 func run() error {
 	ctx := context.Background()
 
-	if (len(os.Args) != 3) {
+	if len(os.Args) != 3 {
 		return fmt.Errorf("Usage: %s <number1> <number2>", os.Args[0])
 	}
 

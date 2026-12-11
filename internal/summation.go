@@ -32,7 +32,7 @@ func (s *Server) Sum(_ context.Context, req *proto.SummationRequest) (*proto.Sum
 
 	fmt.Printf("Summation result: %d\n", sum)
 
-   return &proto.SummationResponse{
-	Result: sum,
-   }, nil
+	return &proto.SummationResponse{
+		Result: sum,
+	}, nil
 }
