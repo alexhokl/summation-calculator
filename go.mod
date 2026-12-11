@@ -1,6 +1,6 @@
 module github.com/alexhokl/summation-calculator
 
-go 1.23.3
+go 1.27.5
 
 require (
 	google.golang.org/grpc v1.68.0

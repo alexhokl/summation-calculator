@@ -24,7 +24,7 @@ func (s *Server) Sum(_ context.Context, req *proto.SummationRequest) (*proto.Sum
 	if a < 0 || b < 0 {
 		return nil, status.Errorf(
 			codes.InvalidArgument,
-			fmt.Sprintf("Invalid argument: a=%d, b=%d", a, b),
+			"Invalid argument: a=%d, b=%d", a, b,
 		)
 	}
 
